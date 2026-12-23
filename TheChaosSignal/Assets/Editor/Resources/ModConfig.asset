@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
+  m_Name: ModConfig
+  m_EditorClassIdentifier: 
+  id: lvChaosSignal
+  title: The Chaos Signal
+  author: 
+  description: "\"Since when were the occult redundancy freaks\" \nMade for Secret
+    Santa 3 as a gift to Rand06 with the prompt, \"Make a module that looks complicated
+    but is simple to solve\". The redundant information that makes it potentially
+    doable without every section, and the very simple determining of the buttons is
+    what I settled on for this. Hope that you enjoy. "
+  version: 1.0.0
+  outputFolder: build
+  previewImage: {fileID: 0}
